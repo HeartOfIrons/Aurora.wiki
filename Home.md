@@ -1,7 +1,7 @@
 
 # Aurora
 
-### What is Aurora?
+### Information
 
 Aurora is a cache (or archive) of open-sourced/free scripts, not pertaining, but mostly Roblox scripts.
 
