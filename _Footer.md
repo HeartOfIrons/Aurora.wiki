@@ -1,1 +1,1 @@
-## <img src="https://github.com/HeartOfIrons/Aurora/blob/main/Assets/Aurora.png" width="20" height="20"> Aurora
+ <img src="https://github.com/HeartOfIrons/Aurora/blob/main/Assets/Aurora.png" width="15" height="15"> Aurora
