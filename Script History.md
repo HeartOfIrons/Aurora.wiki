@@ -1,4 +1,7 @@
 ### SCRIPT HISTORY
+November 18th, 2024, 9:51 PM UTC
+> Create Loader.lua
+
 November 18th, 2024, 9:42 PM UTC
 > Deleted a Temporary file inside of Contents.
 
