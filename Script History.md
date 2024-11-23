@@ -1,4 +1,7 @@
 ### SCRIPT HISTORY
+November 23th, 2024, 3:20 AM UTC
+> DandysWorld.lua added to Obfuscated/Moonsec V3
+
 November 18th, 2024, 9:51 PM UTC
 > Create Loader.lua
 
