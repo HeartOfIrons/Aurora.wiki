@@ -3,10 +3,12 @@ This page represents Functions, Libraries, and other utilities given by executor
 
 ### Functions
 > ### hookmetamethod
-> HookMetaMethod (hookMetaMethod) is used for debugging, exploitation, or interception of what happens when a property or method is called.
+> **Unsupported:** JJSploit (?)
+
+> **About:** HookMetaMethod (hookMetaMethod) is used for debugging, exploitation, or interception of what happens when a property or method is called.
 > > As part of **Hooking Functions** & **Meta Methods**
 
-> > "hookmetamethod" Meta Methods:
-> - __index: Table indexing (i.e., table[key])
-> - __newindex: Controls assignment (i.e., table[key] = value)
-> - __namecall: Intercepts Method Calls (obj:Method())
+> > **"hookmetamethod" Meta Methods:**
+> - __index: Table indexing (i.e., `local value = table[key]`)
+> - __newindex: Controls assignment (i.e., `table[key] = value`)
+> - __namecall: Intercepts Method Calls (i.e., `object:Method(...)`)
