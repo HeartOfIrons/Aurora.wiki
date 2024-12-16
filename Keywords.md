@@ -40,3 +40,10 @@ The "Unsupported" factor of each Function, Library, et cetera gives the Executor
 
 > **Info** | SetFFlag must be run BEFORE Roblox fully loads. Auto execution is recommended.
 > > As part of **Fast Flags**
+
+> ### getgenv: {}
+> **Unsupported** | **Unknown**
+
+> **About** | GetGEnv (getGEnv) Returns the Global Environment (GEnv) table applied to each script. It allows scripts to share global variables and functions.
+> > As part of **Env Access**
+
