@@ -1,4 +1,7 @@
 ### SCRIPT HISTORY
+December 16th, 2024, 6:15 AM UTC
+> Update README.md
+
 November 23th, 2024, 3:20 AM UTC
 > DandysWorld.lua added to Obfuscated/Moonsec V3
 
