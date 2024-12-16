@@ -17,6 +17,7 @@ If your package comes with the Obfuscated directory, it was either edited manual
 ### Schedule
 Our schedule for script additions, negations, updates, and deobfuscation.
 > **December**
+> - `Keywords` Wiki Page 👍 
 > - Revisement of scripts, directories, and Wiki.
 > - Deobfuscation of a few scripts that are merely human-readable or available for deobfuscation. (This excludes MoonSec, etc.)
 
